@@ -14,8 +14,8 @@ When a user visits your page and sends you a message, they'll be talking to your
 1. Click on **My Apps** in the upper right hand corner.
 1. Click on **Add a New App** and enter a display name and contact email.
 1. Click **Create App ID**.
-1. On the next page, click the **Get Started** button for the **Messenger** option.
-1. Under the **Token Generation** section, choose one of your Facebook pages.
+1. On the next page, click the **Set up** button for the **Messenger** option.
+1. Under the **Token Generation** section, choose one of your Facebook pages (**Create a new page** if not exist).
 
 This will generate a **Page Access Token**. Keep this token handy, as you'll need to enter it in BotSharp.
 
