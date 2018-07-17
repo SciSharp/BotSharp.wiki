@@ -21,18 +21,19 @@ This will generate a **Page Access Token**. Keep this token handy, as you'll nee
 
 ## Setting Up BotSharp
 1. Click on the Integrations option in the left menu and switch on Facebook Messenger. In the dialog that opens, enter the following information:
-    * Verify Token - This can be any string and is solely for your purposes
-    * Page Access Token - Enter the token generated in the Facebook Developer Console
-1. Click the Start button.
+    * **Verify Token** - This can be any string and is solely for your purposes
+    * **Page Access Token** - Enter the token generated in the Facebook Developer Console
+1. Or edit agents.json under App_Data\DbInitializer\Agents, update **Page Access Token** and **Verify Token**.
+1. Click the **Start** button.
 
 ## Webhook Configuration
 To configure your agent's webhook, return to the Facebook Developer Console:
 
 1. Click the Setup Webhooks button under the Webhooks section and enter the following information:
-    * Callback URL - This is the URL provided on the Facebook Messenger integration page
-    * Verify Token - This is the token you created
-    * Check the messages and messaging_postbacks options under Subscription Fields
-1. Click the Verify and Save button.
+    * **Callback URL** - This is the URL provided on the Facebook Messenger integration page
+    * **Verify Token** - This is the token you created
+    * Check the **messages** and **messaging_postbacks** options under Subscription Fields
+1. Click the **Verify and Save** button.
 
 ## Testing
 In order to make your agent available for testing, you'll need to make your app public:
