@@ -12,7 +12,7 @@ When a user visits your page and sends you a message, they'll be talking to your
 ## Create a Facebook App
 1. Log into the [Facebook Developer Console](https://developers.facebook.com/).
 1. Click on **My Apps** in the upper right hand corner.
-1. Click on **Add a New App** and enter a name and contact email address
+1. Click on **Add a New App** and enter a display name and contact email.
 1. Click **Create App ID**.
 1. On the next page, click the **Get Started** button for the **Messenger** option.
 1. Under the **Token Generation** section, choose one of your Facebook pages.
