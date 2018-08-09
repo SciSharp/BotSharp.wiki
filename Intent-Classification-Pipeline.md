@@ -33,4 +33,4 @@ Modify the bot.json under the Settings folder, located at your BotPlatform secti
     "Pipe": "BarTokenizer, ZooEntityRecognizer, FooClassifer"
 }
 ```
-Well done. You've wrote a new intent classifer.
+Well done. You've wrote a new intent classifier.
