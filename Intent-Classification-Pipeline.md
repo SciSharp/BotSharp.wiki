@@ -23,7 +23,8 @@ public class FooClassifier : INlpPipeline
 
     public Task<bool> Train(Agent agent, JObject data, PipeModel meta)
     {
-        throw new NotImplementedException()	  }
+        throw new NotImplementedException();
+    }
 }
 ```
 #### 3. Config the pipe
