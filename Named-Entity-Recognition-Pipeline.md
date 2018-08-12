@@ -1,1 +1,1 @@
-Named-entity recognition (NER) (also known as entity identification, entity chunking and entity extraction) is a subtask of conversational bot.
+Named-entity recognition (NER) (also known as entity identification, entity chunking and entity extraction) is a subtask of conversational bot. External services or libraries can be easily integrated through NLP pipeline technology.
